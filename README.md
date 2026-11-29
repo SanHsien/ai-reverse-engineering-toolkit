@@ -220,3 +220,7 @@ pwsh -File tools/dev_check.ps1
 ## 八、 授權條款
 
 [MIT](LICENSE)
+
+---
+
+[![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/SanHsien)
