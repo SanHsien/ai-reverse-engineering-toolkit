@@ -22,7 +22,7 @@
 ## 刻意不做
 | 不做什麼 | 理由 | 什麼情況下重新考慮 |
 | --- | --- | --- |
-| 把 CI 的 `python-version`（3.10、3.13）納入新鮮度比對 | 那是支援範圍的承諾，不是依賴下限；決定記在 `docs/DECISIONS.md` | 調整支援的 Python 範圍時 |
+| 把 CI 的 `python-version`（3.10、3.14）納入新鮮度比對 | 那是支援範圍的承諾，不是依賴下限；決定記在 `docs/DECISIONS.md` | 調整支援的 Python 範圍時 |
 | 加入第三方 pip／npm 依賴 | 工具刻意只用標準庫，`tomllib` 僅在讀 TOML 時延遲載入；新增依賴會同時改變新鮮度檢查的 `ECOSYSTEMS` 與 Dependabot 設定 | 標準庫無法達成某項必要功能時，且需同步更新新鮮度檢查與 Dependabot |
 | 讓 `env_check.py --require` 接受手動偵測工具（如 ghidramcp） | 已決定改為用法錯誤（exit 2），因為手動工具無法自動判定就緒 | 該類工具有可程式化的偵測方式時 |
 

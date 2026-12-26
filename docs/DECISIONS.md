@@ -2,6 +2,12 @@
 
 新的在上面。
 
+## 2026-12-26：CI 只在 Windows 跑
+
+維護者只使用 Windows（2026-12-22 決定不維護 macOS 與 Linux）。Ubuntu 測試已移除；Windows gate 改用最低版 Python 3.10 與最新版 3.14 各跑一次。
+
+**重審條件**：要在 Linux 或 macOS 上實際使用時。
+
 ## 2026-10-28 依賴新鮮度：只比對 workflow 釘住的 Actions
 
 1. **為什麼要加。** 艦隊稽核的 `fre` 欄是紅的，原因是本 repo 沒有新鮮度檢查，不是某個依賴過期。Dependabot 只會一次開一個升級 PR，回答不了「宣告的版本整體落後多少」。
